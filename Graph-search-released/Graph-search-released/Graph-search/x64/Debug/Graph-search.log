@@ -1,0 +1,105 @@
+﻿  funcs.c
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\header.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'funcs.c'을(를) 컴파일하는 중)
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\header.h(6,9): warning C4005: 'SIZE_MAX': 매크로 재정의
+  (소스 파일 'funcs.c'을(를) 컴파일하는 중)
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\limits.h(64,17):
+      'SIZE_MAX'의 이전 정의를 참조하십시오.
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(117,17): error C2065: 'i': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,5): error C2059: 구문 오류: 'for'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,32): error C2143: 구문 오류: '{'이(가) '<=' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,32): error C2059: 구문 오류: '<='
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,42): error C2143: 구문 오류: '{'이(가) '++' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,42): error C2059: 구문 오류: '++'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(119,44): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(124,22): error C2143: 구문 오류: ')'이(가) '+' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(124,22): error C2143: 구문 오류: '{'이(가) '+' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(124,22): error C2059: 구문 오류: '+'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(124,33): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(129,5): error C2059: 구문 오류: 'while'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(163,12): error C2143: 구문 오류: ')'이(가) '문자열' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(163,12): error C2143: 구문 오류: '{'이(가) '문자열' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(163,12): error C2059: 구문 오류: '문자열'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(163,16): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(164,1): error C2059: 구문 오류: '}'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,5): error C2059: 구문 오류: 'for'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,32): error C2143: 구문 오류: '{'이(가) '<=' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,32): error C2059: 구문 오류: '<='
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,42): error C2143: 구문 오류: '{'이(가) '++' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,42): error C2059: 구문 오류: '++'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(170,44): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(175,22): error C2143: 구문 오류: ')'이(가) '+' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(175,22): error C2143: 구문 오류: '{'이(가) '+' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(175,22): error C2059: 구문 오류: '+'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(175,33): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(176,13): error C2466: 상수 크기 0의 배열을 할당할 수 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(176,18): error C2075: 'visited': 초기화에는 중괄호로 묶인 이니셜라이저 목록이 필요합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(178,18): error C2374: 'visit_count': 재정의. 여러 번 초기화했습니다.
+      C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(126,18):
+      'visit_count' 선언을 참조하십시오.
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(180,5): error C2059: 구문 오류: 'while'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(204,12): error C2143: 구문 오류: ')'이(가) '문자열' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(204,12): error C2143: 구문 오류: '{'이(가) '문자열' 앞에 없습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(204,12): error C2059: 구문 오류: '문자열'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(204,16): error C2059: 구문 오류: ')'
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\funcs.c(205,1): error C2059: 구문 오류: '}'
+  main.c
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\header.h(1,1): warning C4819: 현재 코드 페이지(949)에서 표시할 수 없는 문자가 파일에 들어 있습니다. 데이터가 손실되지 않게 하려면 해당 파일을 유니코드 형식으로 저장하십시오.
+  (소스 파일 'main.c'을(를) 컴파일하는 중)
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\header.h(6,9): warning C4005: 'SIZE_MAX': 매크로 재정의
+  (소스 파일 'main.c'을(를) 컴파일하는 중)
+      C:\Program Files\Microsoft Visual Studio\18\Community\VC\Tools\MSVC\14.50.35717\include\limits.h(64,17):
+      'SIZE_MAX'의 이전 정의를 참조하십시오.
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(59,48): error C2065: 'stack': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(59,48): warning C4047: '함수': 'unsigned int *'의 간접 참조 수준이 'int'과(와) 다릅니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(59,48): warning C4024: 'dfs': 형식 및 실제 매개 변수 4의 형식이 서로 다릅니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(123,13): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(123,18): warning C4047: '=': 'int'의 간접 참조 수준이 'MatrixMap *'과(와) 다릅니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(126,24): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(126,28): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(126,17): error C2198: 'char *strcpy(char *,const char *)': 호출에 인수가 너무 적습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(127,17): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(127,21): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(132,31): warning C4018: '<': signed 또는 unsigned가 일치하지 않습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(133,35): warning C4018: '<': signed 또는 unsigned가 일치하지 않습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,29): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,33): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,54): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,58): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,73): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(135,77): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(136,29): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(136,33): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(136,48): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(136,52): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(138,36): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(138,40): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(138,50): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(138,54): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(138,29): error C2198: 'char *strcpy(char *,const char *)': 호출에 인수가 너무 적습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(141,36): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(141,40): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(141,29): error C2198: 'char *strcat(char *,const char *)': 호출에 인수가 너무 적습니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(152,21): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(152,25): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,70): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,74): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,84): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,88): error C2109: 첨자는 배열 또는 포인터 형식을 사용해야 합니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,28): warning C4473: 'printf': 서식 문자열에 대한 인수가 충분하게 전달되지 않았습니다.
+      C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,28):
+      자리 표시자 및 해당 매개 변수에는 variadic 인수가 3개 필요하지만 1개가 제공되었습니다.
+      C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(157,28):
+      누락된 variadic 인수 2이(가) 서식 문자열 '%s'에 필요합니다.
+  
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(165,17): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(166,22): error C2065: 'map2': 선언되지 않은 식별자입니다.
+C:\Users\leesh\Downloads\Graph-search-released\Graph-search-released\main.c(166,22): warning C4022: 'free': 실제 매개 변수 1의 포인터가 일치하지 않습니다.
+  코드를 생성하고 있습니다...
